@@ -33,3 +33,5 @@ Archived. No maintenance planned. Shared for memories/learning.
 
 ## License
 MIT © 2014–2025 Harry Banda
+
+![Screenshots](https://github.com/user-attachments/assets/3bc49a04-97bd-45eb-bd99-023c30360a02)
