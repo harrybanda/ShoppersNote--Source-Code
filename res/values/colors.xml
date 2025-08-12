@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+ <color name="orange_red">#ffc07e</color>
+ <color name="list_selector">#ffc07e</color>
+ <color name="back_color">#fa6f57</color>
+ 
+</resources>

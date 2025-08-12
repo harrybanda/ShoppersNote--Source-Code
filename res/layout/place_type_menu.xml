@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/back_color"
+    android:orientation="vertical" >
+
+    <ScrollView
+        android:id="@+id/scrollView1"
+        android:background="@color/back_color"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentTop="true" >
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/back_color"
+        android:orientation="vertical" >
+            
+     <Button
+        android:id="@+id/Shopping_Malls"
+        android:layout_width="250dp"
+        android:layout_height="45dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="22dp"
+        android:background="@drawable/flat_button"
+        android:onClick="ShoppingMalls"
+        android:text="@string/shopping_mall_button_text"
+        android:textColor="#ffffff" />
+
+    <Button
+        android:id="@+id/Super_Markets"
+        android:layout_width="250dp"
+        android:layout_height="45dp"
+        android:layout_alignLeft="@+id/Shopping_Malls"
+        android:layout_below="@+id/Shopping_Malls"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/flat_button"
+        android:onClick="SuperMarkets"
+        android:text="@string/supermarkets_button_text"
+        android:textColor="#ffffff" />
+
+    <Button
+        android:id="@+id/Home_Goods_Stores"
+        android:layout_width="250dp"
+        android:layout_height="45dp"
+        android:layout_alignLeft="@+id/Super_Markets"
+        android:layout_below="@+id/Super_Markets"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/flat_button"
+        android:onClick="HomeGoodsStores"
+        android:text="@string/home_goods_stores_button_text"
+        android:textColor="#ffffff" />
+
+    <Button
+        android:id="@+id/Clothing_Stores"
+        android:layout_width="250dp"
+        android:layout_height="45dp"
+        android:layout_alignLeft="@+id/Home_Goods_Stores"
+        android:layout_below="@+id/Home_Goods_Stores"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/flat_button"
+        android:onClick="ClothingStores"
+        android:text="@string/clothing_stores_button_text"
+        android:textColor="#ffffff" />
+
+    <Button
+        android:id="@+id/Hardware_Stores"
+        android:layout_width="250dp"
+        android:layout_height="45dp"
+        android:layout_alignLeft="@+id/Clothing_Stores"
+        android:layout_below="@+id/Clothing_Stores"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/flat_button"
+        android:onClick="HardwareStores"
+        android:text="@string/hardware_stores_button_text"
+        android:textColor="#ffffff"/>
+
+    <Button
+        android:id="@+id/Electronics_Stores"
+        android:layout_width="250dp"
+        android:layout_height="45dp"
+        android:layout_alignLeft="@+id/Hardware_Stores"
+        android:layout_below="@+id/Hardware_Stores"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/flat_button"
+        android:onClick="ElectronicsStores"
+        android:text="@string/electronics_store_button_text"
+        android:textColor="#ffffff" />
+
+    <Button
+        android:id="@+id/Jewelry_Stores"
+        android:layout_width="250dp"
+        android:layout_height="45dp"
+        android:layout_alignLeft="@+id/Electronics_Stores"
+        android:layout_below="@+id/Electronics_Stores"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/flat_button"
+        android:onClick="JewelryStores"
+        android:text="@string/jewelry_store_button_text"
+        android:textColor="#ffffff" />
+
+    <Button
+        android:id="@+id/Book_Stores"
+        android:layout_width="250dp"
+        android:layout_height="45dp"
+        android:layout_alignLeft="@+id/Jewelry_Stores"
+        android:layout_below="@+id/Jewelry_Stores"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/flat_button"
+        android:onClick="BookStores"
+        android:text="@string/book_store_button_text"
+        android:textColor="#ffffff" />
+        </RelativeLayout>
+    </ScrollView>
+
+</RelativeLayout>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+
+     
+     <Spinner
+        android:id="@+id/list_spinner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_style"
+        android:scaleType="centerInside"/>
+     
+     <ImageButton 
+        android:src="@drawable/ic_action_edit"
+        android:background="?attr/actionBarItemBackground"
+        android:layout_width="?attr/actionBarSize"
+        android:layout_height="match_parent"
+        android:scaleType="centerInside"
+        android:id="@+id/rename_button"
+        android:layout_toLeftOf="@+id/discard_button"
+        android:onClick="rename"
+        android:contentDescription="@string/cont_desc"
+        android:layout_alignParentTop="true"/>
+                
+     <ImageButton 
+        android:src="@drawable/ic_action_discard"
+        android:background="?attr/actionBarItemBackground"
+        android:layout_width="?attr/actionBarSize"
+        android:layout_height="match_parent"
+        android:scaleType="centerInside"
+        android:id="@+id/discard_button"
+        android:layout_toLeftOf="@+id/add_button"
+        android:onClick="discard"
+        android:contentDescription="@string/cont_desc"
+        android:layout_alignParentTop="true"/>
+    
+    <ImageButton 
+        android:src="@drawable/ic_action_new"
+        android:background="?attr/actionBarItemBackground"
+        android:layout_width="?attr/actionBarSize"
+        android:layout_height="match_parent"
+        android:scaleType="centerInside"
+        android:id="@+id/add_button"
+        android:onClick="add"
+        android:contentDescription="@string/cont_desc"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentTop="true"/>
+</RelativeLayout>
